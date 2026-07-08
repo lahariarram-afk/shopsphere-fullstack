@@ -1,0 +1,24 @@
+.category-btn {
+  padding: 10px 20px;
+  margin: 8px;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category-btn:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.active-category {
+  padding: 10px 20px;
+  margin: 8px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
