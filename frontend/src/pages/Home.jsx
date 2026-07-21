@@ -3,6 +3,7 @@ import ProductCard from "../Components/ProductCard";
 import CategoryList from '../Components/CategoryList';
 import {useState} from "react";
 // import SearchBar from '../Components/SearchBar';
+import { useNavigate } from "react-router-dom";
 
 function Home() {
 
@@ -57,7 +58,15 @@ function Home() {
   const [searchText,setSearchText]=useState("");
   const [cartItems,setCartItems]=useState([]);
 
+  const navigate=useNavigate();
+
   const addToCart=(product) =>{
+    const isLoggedIn=localStorage.getItem("isLoggedIn");
+
+    if(isLoggedIn !== "true"){
+      navigate("/login");
+      return;
+    }
     setCartItems([...cartItems,product]);
   }
 
